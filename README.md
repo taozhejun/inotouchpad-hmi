@@ -4,17 +4,19 @@
 
 **[下载工具包（ZIP）](https://github.com/taozhejun/inotouchpad-hmi/releases/latest/download/inotouchpad-hmi.zip)** · [首个公开版本说明](https://github.com/taozhejun/inotouchpad-hmi/releases/latest)
 
-## 工具数量与用途
+## 支持的工具
 
-首个公开版本的 `tools/` 目录包含 **29 个带独立运行入口的 Python 命令行工具**。这个数量只统计文件名不以下划线开头、带主程序入口的 Python 脚本。下表列出常用工具，便于按任务查找。
+工具包提供 **29 个 Python 命令行工具**，位于 `tools/` 目录。
 
-| 要做什么 | 常用工具 | 用途 |
+| 用途 | 可以做什么 | 工具（省略 `.py`） |
 | --- | --- | --- |
-| 检查运行环境 | `doctor.py` | 检查本机依赖、模板和原厂软件路径 |
-| 从原型或规格生成工程 | `prototype_hmi.py`、`spec_check.py`、`generate.py` | 导入 HTML 原型，校验 JSON 规格，从规格生成原生工程 |
-| 查看和修改已有工程 | `itp_inspect.py`、`export_edit.py` | 查看工程内容，调整控件位置和尺寸，增删画面或报警 |
-| 整理 PLC 点表和多出入口画面 | `plc_point_table.py`、`port_matrix.py` | 整理 PLC 点位，按出入口扩展画面配置 |
-| 校验工程和交互 | `validate.py`、`acceptance.py`、`sim_click_check.py` | 检查生成结果、运行验收流程，并按步骤验证模拟器中的点击交互 |
+| 环境与模板 | 检查本机依赖、核验工程模板、启动原厂编辑器 | `doctor`、`templates`、`launch_editor` |
+| 原型与工程生成 | 从 HTML 采集画面，校验 JSON 规格并生成可编辑工程 | `prototype_hmi`、`spec_check`、`generate`、`nl_pipeline` |
+| PLC 与多出入口 | 导入 PLC 点表，按出入口和模式展开画面，绑定变量与控件状态图 | `plc_point_table`、`port_matrix`、`port_bindings`、`port_state_artwork`、`spec_finalize`、`port_project` |
+| 工程查看与编辑 | 查看画面和变量，导出工程数据，修改控件并回写工程 | `itp_inspect`、`extract`、`export_edit` |
+| 校验与交付 | 检查工程结构、规格一致性和编解码往返结果，执行原厂检查与交付验收 | `validate`、`fidelity_test`、`checks_official`、`delivery_rules`、`acceptance`、`delivery` |
+| 模拟器与画面对比 | 记录模拟器点击结果，对比画面像素差异 | `sim_click_check`、`r21_pixel_gate` |
+| 开发与维护 | 转换工程数据库，解析 Qt 属性和 SimpleCrypt 数据，分析控件属性并同步开发工作区 | `itpcrypt`、`qds_parse`、`simplecrypt_util`、`prop_workbench`、`sync_skill_workspace` |
 
 ## 安装与首次自检
 
