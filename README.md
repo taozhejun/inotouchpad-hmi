@@ -2,14 +2,19 @@
 
 在 Windows 上将 JSON 规格或 HTML 原型转换为可在 InoTouchPad 原厂编辑器中打开的触摸屏工程，也可以回读和修改已有工程。工具包既可作为 Codex 技能使用，也可直接从 PowerShell 运行。
 
-**[下载工具包（ZIP）](https://github.com/taozhejun/inotouchpad-hmi/releases/latest/download/inotouchpad-hmi.zip)** · [首个公开版本说明](https://github.com/taozhejun/inotouchpad-hmi/releases/latest)
+**[下载工具包（ZIP）](https://github.com/taozhejun/inotouchpad-hmi/releases/latest/download/inotouchpad-hmi.zip)** · [最新版本说明](https://github.com/taozhejun/inotouchpad-hmi/releases/latest)
+
+## R28.7 现场参数与 S7 对账
+
+新增 `tools/field_ops.py`。`protect-params` 可批量设置写入权限，支持 `--dry-run` 预览。`set-limit` 可按变量名或 PLC 地址修改输入上下限并回读校验。`audit-s7-db` 可对照博途 DB XML 和可选的 SCL 文件检查地址、类型与限幅。修改工程时建议用 `-o` 另存副本。
 
 ## 支持的工具
 
-工具包提供 **29 个 Python 命令行工具**，位于 `tools/` 目录。
+工具包提供 **30 个 Python 命令行工具**，位于 `tools/` 目录。
 
 | 用途 | 可以做什么 | 工具（省略 `.py`） |
 | --- | --- | --- |
+| 现场调试 | 批量设置参数权限、调整输入范围、核对 S7 变量 | field_ops |
 | 环境与模板 | 检查本机依赖、核验工程模板、启动原厂编辑器 | `doctor`、`templates`、`launch_editor` |
 | 原型与工程生成 | 从 HTML 采集画面，校验 JSON 规格并生成可编辑工程 | `prototype_hmi`、`spec_check`、`generate`、`nl_pipeline` |
 | PLC 与多出入口 | 导入 PLC 点表，按出入口和模式展开画面，绑定变量与控件状态图 | `plc_point_table`、`port_matrix`、`port_bindings`、`port_state_artwork`、`spec_finalize`、`port_project` |
