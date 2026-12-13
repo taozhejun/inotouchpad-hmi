@@ -1,5 +1,7 @@
 # InoTouchPad HMI 工具包
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 在 Windows 上将 JSON 规格或 HTML 原型转换为可在 InoTouchPad 原厂编辑器中打开的触摸屏工程，也可以回读和修改已有工程。工具包既可作为 Codex 技能使用，也可直接从 PowerShell 运行。
 
 **[下载工具包（ZIP）](https://github.com/taozhejun/inotouchpad-hmi/releases/latest/download/inotouchpad-hmi.zip)** · [最新版本说明](https://github.com/taozhejun/inotouchpad-hmi/releases/latest)
@@ -35,3 +37,7 @@ python -X utf8 tools/spec_check.py specs/demo.json
 ```
 
 支持的控件、动作和 PLC 驱动详见包内 `CAPABILITY_MATRIX.md`。
+
+## 许可证
+
+本仓库及 R28.7 工具包中由 taozhejun 持有版权的代码采用 [MIT 许可证](LICENSE)。允许商用、修改和再分发。分发软件副本或实质性部分时，请保留版权声明和许可声明。第三方组件及原厂软件遵循各自的许可条款。
