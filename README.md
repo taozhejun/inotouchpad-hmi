@@ -6,6 +6,10 @@
 
 **[下载工具包（ZIP）](https://github.com/taozhejun/inotouchpad-hmi/releases/latest/download/inotouchpad-hmi.zip)** · [最新版本说明](https://github.com/taozhejun/inotouchpad-hmi/releases/latest)
 
+## R28.8 许可更新
+
+解压后可在工具包根目录查看 `LICENSE`。本版保留 R28.7 的全部功能。
+
 ## R28.7 现场参数与 S7 对账
 
 新增 `tools/field_ops.py`。`protect-params` 可批量设置写入权限，支持 `--dry-run` 预览。`set-limit` 可按变量名或 PLC 地址修改输入上下限并回读校验。`audit-s7-db` 可对照博途 DB XML 和可选的 SCL 文件检查地址、类型与限幅。修改工程时建议用 `-o` 另存副本。
@@ -40,4 +44,4 @@ python -X utf8 tools/spec_check.py specs/demo.json
 
 ## 许可证
 
-本仓库及 R28.7 工具包中由 taozhejun 持有版权的代码采用 [MIT 许可证](LICENSE)。允许商用、修改和再分发。分发软件副本或实质性部分时，请保留版权声明和许可声明。第三方组件及原厂软件遵循各自的许可条款。
+本仓库及发布的工具包中由 taozhejun 持有版权的代码采用 [MIT 许可证](LICENSE)。允许商用、修改和再分发。分发软件副本或实质性部分时，请保留版权声明和许可声明。第三方组件及原厂软件遵循各自的许可条款。
